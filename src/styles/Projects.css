@@ -67,9 +67,25 @@
     .project-item {
         grid-template-columns: 1fr;
         gap: 20px;
+        padding: 40px 0;
     }
 
     .project-link {
         justify-self: start;
+        margin-top: 10px;
+    }
+
+    .project-title {
+        font-size: 2rem;
+    }
+
+    .project-number {
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+
+    .project-tags {
+        flex-wrap: wrap;
+        font-size: 0.8rem;
     }
 }

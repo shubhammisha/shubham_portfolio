@@ -92,4 +92,27 @@
         grid-template-columns: 1fr 1fr;
         gap: 15px;
     }
+
+    .hire-title {
+        font-size: clamp(3rem, 12vw, 5rem);
+        margin-bottom: 40px;
+    }
+
+    .contact-card-minimal {
+        padding: 20px 15px;
+    }
+
+    .icon-wrapper {
+        font-size: 2.5rem;
+    }
+
+    .contact-card-minimal h3 {
+        font-size: 1rem;
+    }
+
+    .back-button {
+        top: 20px;
+        left: 20px;
+        font-size: 1rem;
+    }
 }

@@ -67,11 +67,14 @@ h6 {
 }
 
 .text-massive {
-    font-size: clamp(4rem, 15vw, 20rem);
+    font-size: clamp(2.5rem, 13vw, 20rem);
+    /* Reduced min size for mobile */
     font-weight: 900;
     letter-spacing: -0.02em;
     text-transform: uppercase;
-    line-height: 0.85;
+    line-height: 0.9;
+    word-break: break-word;
+    /* Prevent overflow */
 }
 
 .text-outline {
@@ -82,7 +85,14 @@ h6 {
 .container {
     max-width: 1400px;
     margin: 0 auto;
-    padding: 0 40px;
+    padding: 0 20px;
+    /* Reduced padding for mobile */
+}
+
+@media (min-width: 768px) {
+    .container {
+        padding: 0 40px;
+    }
 }
 
 /* Smooth Scroll Behavior */

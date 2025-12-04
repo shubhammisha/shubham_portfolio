@@ -44,3 +44,14 @@
     text-transform: uppercase;
     letter-spacing: 1px;
 }
+
+@media (max-width: 768px) {
+    .cert-list {
+        grid-template-columns: 1fr;
+    }
+
+    .cert-item {
+        min-height: auto;
+        padding: 25px;
+    }
+}
