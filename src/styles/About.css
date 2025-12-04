@@ -1,0 +1,97 @@
+.about-section {
+    padding: 150px 0;
+    background: var(--bg-color);
+    color: var(--text-primary);
+}
+
+.about-header {
+    margin-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    line-height: 0.8;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+}
+
+.bio-text {
+    font-size: 1.3rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    margin-bottom: 3rem;
+}
+
+.section-subtitle {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--accent-primary);
+}
+
+.education-block,
+.stats-block {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.edu-item,
+.exp-item {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 20px;
+}
+
+.edu-year,
+.exp-year {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    color: var(--accent-primary);
+    opacity: 0.8;
+    min-width: 80px;
+}
+
+.edu-details h4,
+.exp-details h4 {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+    color: var(--text-primary);
+}
+
+.edu-details p,
+.exp-role {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.exp-desc {
+    list-style: none;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.exp-desc li {
+    margin-bottom: 5px;
+    position: relative;
+    padding-left: 10px;
+}
+
+.exp-desc li::before {
+    content: '-';
+    position: absolute;
+    left: 0;
+    color: var(--accent-primary);
+}
+
+@media (max-width: 768px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+}
